@@ -1,0 +1,590 @@
+{
+    "metadata": {
+        "version": "1.0.0",
+        "lastUpdated": "2025-01-15T10:30:00Z",
+        "totalLinks": 24,
+        "totalCategories": 8
+    },
+    "categories": [
+        {
+            "id": "cat-001",
+            "name": "Desarrollo Web",
+            "slug": "desarrollo-web",
+            "description": "Recursos y herramientas para desarrolladores web",
+            "icon": "fa-code",
+            "color": "#3498db",
+            "parentId": null,
+            "order": 1,
+            "isActive": true,
+            "createdAt": "2025-01-01T00:00:00Z"
+        },
+        {
+            "id": "cat-002",
+            "name": "Diseño",
+            "slug": "diseno",
+            "description": "Herramientas de diseño gráfico y UI/UX",
+            "icon": "fa-palette",
+            "color": "#9b59b6",
+            "parentId": null,
+            "order": 2,
+            "isActive": true,
+            "createdAt": "2025-01-01T00:00:00Z"
+        },
+        {
+            "id": "cat-003",
+            "name": "Herramientas",
+            "slug": "herramientas",
+            "description": "Utilidades y herramientas de productividad",
+            "icon": "fa-tools",
+            "color": "#e67e22",
+            "parentId": null,
+            "order": 3,
+            "isActive": true,
+            "createdAt": "2025-01-01T00:00:00Z"
+        },
+        {
+            "id": "cat-004",
+            "name": "Educación",
+            "slug": "educacion",
+            "description": "Plataformas de aprendizaje y cursos online",
+            "icon": "fa-graduation-cap",
+            "color": "#27ae60",
+            "parentId": null,
+            "order": 4,
+            "isActive": true,
+            "createdAt": "2025-01-01T00:00:00Z"
+        },
+        {
+            "id": "cat-005",
+            "name": "Noticias",
+            "slug": "noticias",
+            "description": "Portales de noticias y actualidad",
+            "icon": "fa-newspaper",
+            "color": "#e74c3c",
+            "parentId": null,
+            "order": 5,
+            "isActive": true,
+            "createdAt": "2025-01-01T00:00:00Z"
+        },
+        {
+            "id": "cat-006",
+            "name": "Redes Sociales",
+            "slug": "redes-sociales",
+            "description": "Plataformas de redes sociales",
+            "icon": "fa-share-alt",
+            "color": "#1abc9c",
+            "parentId": null,
+            "order": 6,
+            "isActive": true,
+            "createdAt": "2025-01-01T00:00:00Z"
+        },
+        {
+            "id": "cat-007",
+            "name": "Entretenimiento",
+            "slug": "entretenimiento",
+            "description": "Ocio, streaming y multimedia",
+            "icon": "fa-film",
+            "color": "#f39c12",
+            "parentId": null,
+            "order": 7,
+            "isActive": true,
+            "createdAt": "2025-01-01T00:00:00Z"
+        },
+        {
+            "id": "cat-008",
+            "name": "Negocios",
+            "slug": "negocios",
+            "description": "Recursos empresariales y finanzas",
+            "icon": "fa-briefcase",
+            "color": "#34495e",
+            "parentId": null,
+            "order": 8,
+            "isActive": true,
+            "createdAt": "2025-01-01T00:00:00Z"
+        }
+    ],
+    "links": [
+        {
+            "id": "link-001",
+            "url": "https://developer.mozilla.org",
+            "title": "MDN Web Docs",
+            "description": "Documentación completa para desarrolladores web. HTML, CSS, JavaScript y más.",
+            "categoryId": "cat-001",
+            "tags": [
+                "documentación",
+                "javascript",
+                "html",
+                "css",
+                "referencia"
+            ],
+            "favicon": "https://developer.mozilla.org/favicon.ico",
+            "thumbnail": null,
+            "clicks": 245,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T10:00:00Z",
+            "updatedAt": "2025-01-10T15:30:00Z"
+        },
+        {
+            "id": "link-002",
+            "url": "https://github.com",
+            "title": "GitHub",
+            "description": "Plataforma de desarrollo colaborativo y control de versiones con Git.",
+            "categoryId": "cat-001",
+            "tags": [
+                "git",
+                "repositorios",
+                "código",
+                "colaboración"
+            ],
+            "favicon": "https://github.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 520,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T10:05:00Z",
+            "updatedAt": "2025-01-12T09:00:00Z"
+        },
+        {
+            "id": "link-003",
+            "url": "https://stackoverflow.com",
+            "title": "Stack Overflow",
+            "description": "Comunidad de preguntas y respuestas para programadores.",
+            "categoryId": "cat-001",
+            "tags": [
+                "comunidad",
+                "preguntas",
+                "programación",
+                "ayuda"
+            ],
+            "favicon": "https://stackoverflow.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 380,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T10:10:00Z",
+            "updatedAt": "2025-01-11T14:20:00Z"
+        },
+        {
+            "id": "link-004",
+            "url": "https://codepen.io",
+            "title": "CodePen",
+            "description": "Editor de código online para HTML, CSS y JavaScript con vista previa en vivo.",
+            "categoryId": "cat-001",
+            "tags": [
+                "editor",
+                "frontend",
+                "playground",
+                "demos"
+            ],
+            "favicon": "https://codepen.io/favicon.ico",
+            "thumbnail": null,
+            "clicks": 156,
+            "isFeatured": false,
+            "isActive": true,
+            "createdAt": "2025-01-02T08:00:00Z",
+            "updatedAt": "2025-01-02T08:00:00Z"
+        },
+        {
+            "id": "link-005",
+            "url": "https://www.figma.com",
+            "title": "Figma",
+            "description": "Herramienta de diseño colaborativo para interfaces y prototipos.",
+            "categoryId": "cat-002",
+            "tags": [
+                "diseño",
+                "ui",
+                "ux",
+                "prototipos",
+                "colaboración"
+            ],
+            "favicon": "https://www.figma.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 312,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T11:00:00Z",
+            "updatedAt": "2025-01-13T10:00:00Z"
+        },
+        {
+            "id": "link-006",
+            "url": "https://www.canva.com",
+            "title": "Canva",
+            "description": "Plataforma de diseño gráfico fácil de usar para crear contenido visual.",
+            "categoryId": "cat-002",
+            "tags": [
+                "diseño",
+                "gráficos",
+                "plantillas",
+                "social media"
+            ],
+            "favicon": "https://www.canva.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 278,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T11:30:00Z",
+            "updatedAt": "2025-01-08T16:45:00Z"
+        },
+        {
+            "id": "link-007",
+            "url": "https://dribbble.com",
+            "title": "Dribbble",
+            "description": "Comunidad de diseñadores para compartir y descubrir trabajo creativo.",
+            "categoryId": "cat-002",
+            "tags": [
+                "inspiración",
+                "portfolio",
+                "diseñadores",
+                "creatividad"
+            ],
+            "favicon": "https://dribbble.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 145,
+            "isFeatured": false,
+            "isActive": true,
+            "createdAt": "2025-01-03T09:00:00Z",
+            "updatedAt": "2025-01-03T09:00:00Z"
+        },
+        {
+            "id": "link-008",
+            "url": "https://notion.so",
+            "title": "Notion",
+            "description": "Espacio de trabajo todo en uno para notas, documentos y gestión de proyectos.",
+            "categoryId": "cat-003",
+            "tags": [
+                "productividad",
+                "notas",
+                "organización",
+                "colaboración"
+            ],
+            "favicon": "https://notion.so/favicon.ico",
+            "thumbnail": null,
+            "clicks": 423,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T12:00:00Z",
+            "updatedAt": "2025-01-14T11:30:00Z"
+        },
+        {
+            "id": "link-009",
+            "url": "https://trello.com",
+            "title": "Trello",
+            "description": "Herramienta de gestión de proyectos con tableros Kanban.",
+            "categoryId": "cat-003",
+            "tags": [
+                "proyectos",
+                "kanban",
+                "tareas",
+                "equipos"
+            ],
+            "favicon": "https://trello.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 198,
+            "isFeatured": false,
+            "isActive": true,
+            "createdAt": "2025-01-02T10:00:00Z",
+            "updatedAt": "2025-01-02T10:00:00Z"
+        },
+        {
+            "id": "link-010",
+            "url": "https://www.google.com/drive",
+            "title": "Google Drive",
+            "description": "Almacenamiento en la nube y suite de productividad de Google.",
+            "categoryId": "cat-003",
+            "tags": [
+                "almacenamiento",
+                "nube",
+                "documentos",
+                "google"
+            ],
+            "favicon": "https://www.google.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 567,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T12:30:00Z",
+            "updatedAt": "2025-01-15T08:00:00Z"
+        },
+        {
+            "id": "link-011",
+            "url": "https://www.coursera.org",
+            "title": "Coursera",
+            "description": "Plataforma de cursos online de universidades y empresas líderes.",
+            "categoryId": "cat-004",
+            "tags": [
+                "cursos",
+                "certificados",
+                "universidad",
+                "aprendizaje"
+            ],
+            "favicon": "https://www.coursera.org/favicon.ico",
+            "thumbnail": null,
+            "clicks": 234,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T13:00:00Z",
+            "updatedAt": "2025-01-09T17:00:00Z"
+        },
+        {
+            "id": "link-012",
+            "url": "https://www.udemy.com",
+            "title": "Udemy",
+            "description": "Marketplace de cursos online sobre cualquier tema.",
+            "categoryId": "cat-004",
+            "tags": [
+                "cursos",
+                "tutoriales",
+                "habilidades",
+                "online"
+            ],
+            "favicon": "https://www.udemy.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 189,
+            "isFeatured": false,
+            "isActive": true,
+            "createdAt": "2025-01-02T14:00:00Z",
+            "updatedAt": "2025-01-02T14:00:00Z"
+        },
+        {
+            "id": "link-013",
+            "url": "https://www.freecodecamp.org",
+            "title": "freeCodeCamp",
+            "description": "Aprende a programar gratis con proyectos prácticos y certificaciones.",
+            "categoryId": "cat-004",
+            "tags": [
+                "programación",
+                "gratis",
+                "certificados",
+                "práctica"
+            ],
+            "favicon": "https://www.freecodecamp.org/favicon.ico",
+            "thumbnail": null,
+            "clicks": 312,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T13:30:00Z",
+            "updatedAt": "2025-01-07T12:00:00Z"
+        },
+        {
+            "id": "link-014",
+            "url": "https://www.bbc.com/news",
+            "title": "BBC News",
+            "description": "Noticias internacionales de la BBC.",
+            "categoryId": "cat-005",
+            "tags": [
+                "noticias",
+                "internacional",
+                "actualidad",
+                "mundo"
+            ],
+            "favicon": "https://www.bbc.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 456,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T14:00:00Z",
+            "updatedAt": "2025-01-15T06:00:00Z"
+        },
+        {
+            "id": "link-015",
+            "url": "https://www.elpais.com",
+            "title": "El País",
+            "description": "Diario de noticias en español con cobertura internacional.",
+            "categoryId": "cat-005",
+            "tags": [
+                "noticias",
+                "españa",
+                "español",
+                "periódico"
+            ],
+            "favicon": "https://www.elpais.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 234,
+            "isFeatured": false,
+            "isActive": true,
+            "createdAt": "2025-01-02T15:00:00Z",
+            "updatedAt": "2025-01-02T15:00:00Z"
+        },
+        {
+            "id": "link-016",
+            "url": "https://techcrunch.com",
+            "title": "TechCrunch",
+            "description": "Noticias sobre startups, tecnología e innovación.",
+            "categoryId": "cat-005",
+            "tags": [
+                "tecnología",
+                "startups",
+                "innovación",
+                "tech"
+            ],
+            "favicon": "https://techcrunch.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 178,
+            "isFeatured": false,
+            "isActive": true,
+            "createdAt": "2025-01-03T16:00:00Z",
+            "updatedAt": "2025-01-03T16:00:00Z"
+        },
+        {
+            "id": "link-017",
+            "url": "https://twitter.com",
+            "title": "X (Twitter)",
+            "description": "Red social de microblogging y noticias en tiempo real.",
+            "categoryId": "cat-006",
+            "tags": [
+                "social",
+                "microblogging",
+                "noticias",
+                "tendencias"
+            ],
+            "favicon": "https://twitter.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 890,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T15:00:00Z",
+            "updatedAt": "2025-01-15T09:00:00Z"
+        },
+        {
+            "id": "link-018",
+            "url": "https://www.linkedin.com",
+            "title": "LinkedIn",
+            "description": "Red profesional para networking y búsqueda de empleo.",
+            "categoryId": "cat-006",
+            "tags": [
+                "profesional",
+                "empleo",
+                "networking",
+                "carrera"
+            ],
+            "favicon": "https://www.linkedin.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 567,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T15:30:00Z",
+            "updatedAt": "2025-01-14T10:00:00Z"
+        },
+        {
+            "id": "link-019",
+            "url": "https://www.instagram.com",
+            "title": "Instagram",
+            "description": "Red social para compartir fotos y videos.",
+            "categoryId": "cat-006",
+            "tags": [
+                "fotos",
+                "videos",
+                "social",
+                "stories"
+            ],
+            "favicon": "https://www.instagram.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 723,
+            "isFeatured": false,
+            "isActive": true,
+            "createdAt": "2025-01-02T16:00:00Z",
+            "updatedAt": "2025-01-02T16:00:00Z"
+        },
+        {
+            "id": "link-020",
+            "url": "https://www.youtube.com",
+            "title": "YouTube",
+            "description": "Plataforma de videos más grande del mundo.",
+            "categoryId": "cat-007",
+            "tags": [
+                "videos",
+                "streaming",
+                "música",
+                "tutoriales"
+            ],
+            "favicon": "https://www.youtube.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 1250,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T16:00:00Z",
+            "updatedAt": "2025-01-15T10:00:00Z"
+        },
+        {
+            "id": "link-021",
+            "url": "https://www.netflix.com",
+            "title": "Netflix",
+            "description": "Servicio de streaming de películas y series.",
+            "categoryId": "cat-007",
+            "tags": [
+                "streaming",
+                "películas",
+                "series",
+                "entretenimiento"
+            ],
+            "favicon": "https://www.netflix.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 678,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T16:30:00Z",
+            "updatedAt": "2025-01-13T20:00:00Z"
+        },
+        {
+            "id": "link-022",
+            "url": "https://open.spotify.com",
+            "title": "Spotify",
+            "description": "Servicio de streaming de música y podcasts.",
+            "categoryId": "cat-007",
+            "tags": [
+                "música",
+                "streaming",
+                "podcasts",
+                "playlists"
+            ],
+            "favicon": "https://open.spotify.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 534,
+            "isFeatured": false,
+            "isActive": true,
+            "createdAt": "2025-01-02T17:00:00Z",
+            "updatedAt": "2025-01-02T17:00:00Z"
+        },
+        {
+            "id": "link-023",
+            "url": "https://www.shopify.com",
+            "title": "Shopify",
+            "description": "Plataforma de comercio electrónico para crear tiendas online.",
+            "categoryId": "cat-008",
+            "tags": [
+                "ecommerce",
+                "tienda",
+                "ventas",
+                "negocio"
+            ],
+            "favicon": "https://www.shopify.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 234,
+            "isFeatured": true,
+            "isActive": true,
+            "createdAt": "2025-01-01T17:00:00Z",
+            "updatedAt": "2025-01-10T14:00:00Z"
+        },
+        {
+            "id": "link-024",
+            "url": "https://www.hubspot.com",
+            "title": "HubSpot",
+            "description": "Plataforma de CRM, marketing y ventas.",
+            "categoryId": "cat-008",
+            "tags": [
+                "crm",
+                "marketing",
+                "ventas",
+                "automatización"
+            ],
+            "favicon": "https://www.hubspot.com/favicon.ico",
+            "thumbnail": null,
+            "clicks": 156,
+            "isFeatured": false,
+            "isActive": true,
+            "createdAt": "2025-01-03T18:00:00Z",
+            "updatedAt": "2025-01-03T18:00:00Z"
+        }
+    ]
+}

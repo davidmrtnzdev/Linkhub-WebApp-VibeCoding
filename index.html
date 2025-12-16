@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkHub - Directorio de Enlaces</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <a href="/" class="logo">
+                <i class="fas fa-link"></i>
+                <span>LinkHub</span>
+            </a>
+
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Buscar enlaces..." autocomplete="off">
+                <button class="clear-search" id="clearSearch" style="display: none;">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="header-actions">
+                <button class="btn btn-primary" id="addLinkBtn">
+                    <i class="fas fa-plus"></i>
+                    <span>Añadir Enlace</span>
+                </button>
+                <button class="btn btn-icon mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="main-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h3>Categorías</h3>
+            </div>
+            <ul class="category-list" id="categoryList">
+                <!-- Categorías se cargan dinámicamente -->
+            </ul>
+        </aside>
+
+        <!-- Overlay para móvil -->
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- Contenido Principal -->
+        <main class="main-content">
+            <div class="content-header">
+                <h2 class="section-title">
+                    <span id="currentCategory">Todos los enlaces</span>
+                    <span class="link-count" id="linkCount">(0 enlaces)</span>
+                </h2>
+
+                <div class="view-options">
+                    <select id="sortSelect" class="sort-select">
+                        <option value="recent">Más recientes</option>
+                        <option value="popular">Más populares</option>
+                        <option value="alpha">Alfabético</option>
+                    </select>
+
+                    <div class="view-toggle">
+                        <button class="view-btn active" data-view="grid" title="Vista cuadrícula">
+                            <i class="fas fa-th"></i>
+                        </button>
+                        <button class="view-btn" data-view="list" title="Vista lista">
+                            <i class="fas fa-list"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grid de enlaces -->
+            <div class="links-grid" id="linksContainer">
+                <!-- Enlaces se cargan dinámicamente -->
+            </div>
+
+            <!-- Estado vacío -->
+            <div class="empty-state" id="emptyState" style="display: none;">
+                <i class="fas fa-inbox"></i>
+                <h3>No hay enlaces</h3>
+                <p>No se encontraron enlaces en esta categoría.</p>
+                <button class="btn btn-primary" id="addFirstLink">
+                    <i class="fas fa-plus"></i> Añadir primer enlace
+                </button>
+            </div>
+
+            <!-- Loading -->
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal Añadir/Editar Enlace -->
+    <div class="modal-overlay" id="linkModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2 id="modalTitle">Añadir Nuevo Enlace</h2>
+                <button class="modal-close" id="closeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <form id="linkForm" class="modal-body">
+                <input type="hidden" id="linkId" name="id">
+
+                <div class="form-group">
+                    <label for="linkUrl">URL *</label>
+                    <input type="url" id="linkUrl" name="url" required placeholder="https://ejemplo.com">
+                    <span class="form-hint">Incluye http:// o https://</span>
+                    <span class="form-error" id="urlError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="linkTitle">Título *</label>
+                    <input type="text" id="linkTitle" name="title" required maxlength="100"
+                        placeholder="Nombre del sitio">
+                    <span class="form-error" id="titleError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="linkDescription">Descripción</label>
+                    <textarea id="linkDescription" name="description" rows="3" maxlength="500"
+                        placeholder="Breve descripción del enlace..."></textarea>
+                    <span class="char-count"><span id="descCharCount">0</span>/500</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="linkCategory">Categoría *</label>
+                    <select id="linkCategory" name="categoryId" required>
+                        <option value="">Selecciona una categoría</option>
+                        <!-- Opciones se cargan dinámicamente -->
+                    </select>
+                    <span class="form-error" id="categoryError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="linkTags">Etiquetas</label>
+                    <input type="text" id="linkTags" name="tags" placeholder="javascript, tutorial, gratis">
+                    <span class="form-hint">Separadas por comas</span>
+                </div>
+            </form>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" id="cancelBtn">
+                    Cancelar
+                </button>
+                <button type="submit" form="linkForm" class="btn btn-primary" id="saveBtn">
+                    <i class="fas fa-save"></i> Guardar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Confirmar Eliminación -->
+    <div class="modal-overlay" id="deleteModal">
+        <div class="modal modal-sm">
+            <div class="modal-header">
+                <h2>Confirmar Eliminación</h2>
+                <button class="modal-close" id="closeDeleteModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <p>¿Estás seguro de que deseas eliminar este enlace?</p>
+                <p class="text-muted" id="deleteLinkTitle"></p>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" id="cancelDeleteBtn">
+                    Cancelar
+                </button>
+                <button type="button" class="btn btn-danger" id="confirmDeleteBtn">
+                    <i class="fas fa-trash"></i> Eliminar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
